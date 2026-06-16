@@ -38,11 +38,7 @@ activities = {
         "schedule": "Mondays, Wednesdays, Fridays, 2:00 PM - 3:00 PM",
         "max_participants": 30,
         "participants": ["john@mergington.edu", "olivia@mergington.edu"]
-    }
-}
-
-# Additional activities
-activities.update({
+    },
     "Soccer Team": {
         "description": "Competitive soccer training and matches",
         "schedule": "Tuesdays and Thursdays, 4:00 PM - 6:00 PM",
@@ -79,7 +75,7 @@ activities.update({
         "max_participants": 20,
         "participants": ["mia@mergington.edu"]
     }
-})
+}
 
 
 @app.get("/")
